@@ -1,0 +1,14 @@
+{
+  "macro": {
+    "design_id": "DAHOMTNajo4",
+    "title": "PM Tearsheet",
+    "chart_elements": {
+      "growth": "PBgjyXZftDWS8qd0-LBvSLjvNcP5sfzCl",
+      "risk_return": "PBgjyXZftDWS8qd0-LBRTQgRvx6KZjqqx"
+    }
+  },
+  "systematic": {"design_id": null, "chart_elements": {"growth": null, "risk_return": null}},
+  "market_neutral": {"design_id": null, "chart_elements": {"growth": null, "risk_return": null}},
+  "tactical": {"design_id": null, "chart_elements": {"growth": null, "risk_return": null}},
+  "fundamental_ls": {"design_id": null, "chart_elements": {"growth": null, "risk_return": null}}
+}

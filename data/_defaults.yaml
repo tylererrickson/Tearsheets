@@ -1,0 +1,41 @@
+# Shared values that apply to every strategy tearsheet for a given
+# reporting period. Per-strategy files (macro.yaml, tactical.yaml, ...)
+# are merged on top of this file and win on any key collision.
+
+firm:
+  name: "Riptide Advisors"
+  wordmark: "RIPTIDE ADVISORS"
+  address: "12 Havemeyer Pl Suite 200, Greenwich, CT 06830"
+  email: "info@riptide-advisors.com"
+  website: "www.riptide-advisors.com"
+
+fund_name: "Riptide Opportunities Fund"
+factsheet_month: "May 2026"
+cusip: "76799E955"
+confidentiality_line: "FOR QUALIFIED PURCHASERS ONLY"
+
+# Platform-wide risk guardrails (same across strategies per the master
+# fund factsheet). Override per-strategy if a strategy carries a
+# tighter limit.
+guardrails:
+  - ["Max Single-Manager Allocation", "TBD"]
+  - ["Manager-Level Stop-Loss", "60–70% of Equity"]
+  - ["Max Single-Name Position", "5% of Gross"]
+  - ["Liquidity (≤5-day)", "≥95% of NAV"]
+  - ["Max Investment Account Gross Leverage", "5–10x (based on Daily VaR)"]
+  - ["Daily Portfolio VaR (95%)", "≤1.5% of NAV"]
+
+disclosures:
+  informational: >
+    This document does not constitute an offer to sell or a solicitation of an offer to buy any securities.
+    Past performance is not indicative of future results. All returns are estimated, unaudited, and subject to change.
+    Investments in the Fund involve significant risks including loss of the entire investment. The Fund is only
+    available to qualified purchasers as defined under the Investment Company Act of 1940.
+  confidentiality: >
+    The information contained herein is confidential and proprietary to Riptide Advisors LLC and may not be
+    reproduced or distributed without prior written consent. Any projections, forecasts, or estimates are
+    forward-looking statements based on current assumptions.
+  registration: >
+    Riptide Advisors LLC is an Exempt Reporting Adviser (ERA) under the Investment Advisers Act of 1940. As an ERA,
+    the firm files Form ADV with the SEC. ERA status does not imply a certain level of skill or training. Additional
+    information is available in its Form ADV upon request.

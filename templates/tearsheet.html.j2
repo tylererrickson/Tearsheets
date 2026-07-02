@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>{{ strategy.name }} Strategy Tearsheet — {{ factsheet_month }}</title>
+<style>
+  @page {
+    size: Letter;
+    margin: 0.45in 0.55in 0.6in 0.55in;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: "Helvetica Neue", Arial, sans-serif;
+    color: #1c2b34;
+    font-size: 9.2pt;
+    line-height: 1.42;
+    margin: 0;
+  }
+  .placeholder {
+    color: #b3491f;
+    font-style: italic;
+    background: #fdf1ea;
+    border: 1px dashed #e0a479;
+    border-radius: 3px;
+    padding: 0 4px;
+  }
+  .placeholder-block {
+    color: #b3491f;
+    font-style: italic;
+    background: #fdf1ea;
+    border: 1px dashed #e0a479;
+    border-radius: 4px;
+    padding: 10px 12px;
+    font-size: 8.6pt;
+  }
+
+  /* ---------- Header ---------- */
+  .header {
+    background: linear-gradient(120deg, #0a2438 0%, #123a52 55%, #1a5570 100%);
+    color: #ffffff;
+    padding: 16px 22px 14px 22px;
+    border-radius: 4px;
+    position: relative;
+    overflow: hidden;
+    margin-bottom: 14px;
+  }
+  .header-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+  }
+  .brand {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  .brand-mark {
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 35% 30%, #7fd0dd, #1f8fae 60%, #0a2438 100%);
+    flex-shrink: 0;
+  }
+  .brand-name {
+    font-size: 13.5pt;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+  }
+  .header-meta {
+    text-align: right;
+    font-size: 7.6pt;
+    line-height: 1.5;
+    color: #cfe3ec;
+  }
+  .header-meta strong { color: #ffffff; font-size: 8.2pt; }
+  .header-title {
+    font-size: 22pt;
+    font-weight: 700;
+    margin: 14px 0 2px 0;
+  }
+  .header-subtitle {
+    font-size: 9.5pt;
+    letter-spacing: 2.5px;
+    color: #a9d4e0;
+    font-weight: 600;
+    text-transform: uppercase;
+  }
+
+  h2.section-title {
+    font-size: 11pt;
+    font-weight: 700;
+    color: #0a2438;
+    border-bottom: 2px solid #123a52;
+    padding-bottom: 3px;
+    margin: 16px 0 8px 0;
+  }
+
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 8.6pt;
+  }
+  .info-table td {
+    padding: 5px 8px;
+    border-bottom: 1px solid #e2ebef;
+  }
+  .info-table td.label {
+    color: #46585f;
+    width: 32%;
+  }
+  .info-table td.value {
+    font-weight: 700;
+    color: #0a2438;
+    width: 18%;
+  }
+  .panel-title {
+    background: #123a52;
+    color: #fff;
+    font-weight: 700;
+    padding: 6px 10px;
+    font-size: 8.8pt;
+  }
+  .panel {
+    border: 1px solid #123a52;
+    border-radius: 3px;
+    overflow: hidden;
+  }
+
+  .two-col { display: flex; gap: 16px; }
+  .two-col > div { flex: 1; }
+
+  .returns-table th, .returns-table td {
+    text-align: center;
+    padding: 5px 3px;
+    font-size: 8.2pt;
+  }
+  .returns-table thead th {
+    background: #123a52;
+    color: #fff;
+    font-weight: 600;
+  }
+  .returns-table td:first-child, .returns-table th:first-child {
+    text-align: left;
+    padding-left: 8px;
+    font-weight: 700;
+  }
+  .returns-table tbody tr:nth-child(odd) { background: #f4f9fb; }
+  .returns-table td.ytd { background: #dcedf2; font-weight: 700; }
+  .pos { color: #1a7d3c; font-weight: 600; }
+  .neg { color: #b3271f; font-weight: 600; }
+
+  .chart-box {
+    border: 1px solid #dbe6ea;
+    border-radius: 4px;
+    padding: 8px;
+  }
+  .chart-box img { width: 100%; display: block; }
+  .chart-caption {
+    font-size: 7.4pt;
+    color: #6b7b83;
+    font-style: italic;
+    margin-top: 2px;
+  }
+
+  .char-table td {
+    padding: 5px 6px;
+    border-bottom: 1px solid #e2ebef;
+    font-size: 8.4pt;
+  }
+  .char-table td.label { color: #46585f; }
+  .char-table td.value { font-weight: 700; text-align: right; color: #0a2438; }
+
+  .guardrail-table th, .guardrail-table td {
+    padding: 5px 8px;
+    font-size: 8.2pt;
+  }
+  .guardrail-table thead th {
+    background: #123a52;
+    color: #fff;
+    text-align: left;
+    font-weight: 600;
+  }
+  .guardrail-table thead th:last-child, .guardrail-table td:last-child { text-align: right; }
+  .guardrail-table tbody tr:nth-child(odd) { background: #f4f9fb; }
+
+  .pm-card {
+    display: flex;
+    gap: 14px;
+    border: 1px solid #dbe6ea;
+    border-radius: 4px;
+    padding: 12px;
+  }
+  .pm-photo {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: #e2ebef;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 7.5pt;
+    color: #8496a0;
+    text-align: center;
+    border: 1px dashed #b7c6cc;
+  }
+  .pm-name { font-size: 10pt; font-weight: 700; color: #0a2438; }
+  .pm-title { font-size: 8.4pt; color: #1f8fae; font-weight: 600; margin-bottom: 4px; }
+
+  .footer {
+    margin-top: 16px;
+    font-size: 7pt;
+    color: #46585f;
+  }
+  .footer .disclosure-block { margin-bottom: 4px; }
+  .footer .disclosure-block b { color: #1c2b34; }
+  .footer-bar {
+    background: #0a2438;
+    color: #cfe3ec;
+    text-align: center;
+    font-size: 7.4pt;
+    padding: 6px 8px;
+    border-radius: 3px;
+    margin-top: 8px;
+  }
+</style>
+</head>
+<body>
+
+{% macro ph(value, token) -%}
+  {%- if value is none or value == "" -%}
+    <span class="placeholder">[{{ token }}]</span>
+  {%- else -%}
+    {{ value }}
+  {%- endif -%}
+{%- endmacro %}
+
+{% macro signed(value) -%}
+  <span class="{{ 'pos' if value >= 0 else 'neg' }}">{{ "%+.1f"|format(value) }}</span>
+{%- endmacro %}
+
+{% macro monthcell(value) -%}
+  {%- if value is none -%}
+    &mdash;
+  {%- elif value == "TBD" -%}
+    <span class="placeholder">INSERT</span>
+  {%- else -%}
+    {{ signed(value) }}
+  {%- endif -%}
+{%- endmacro %}
+
+<!-- ================= HEADER ================= -->
+<div class="header">
+  <div class="header-top">
+    <div class="brand">
+      <div class="brand-mark"></div>
+      <div class="brand-name">{{ firm.wordmark }}</div>
+    </div>
+    <div class="header-meta">
+      <strong>Tearsheet: {{ factsheet_month }}</strong><br>
+      {{ confidentiality_line }}<br>
+      {{ fund_name }} &middot; CUSIP: {{ cusip }}
+    </div>
+  </div>
+  <div class="header-title">{{ strategy.name }} Strategy</div>
+  <div class="header-subtitle">PORTFOLIO MANAGER TEARSHEET</div>
+</div>
+
+<!-- ================= STRATEGY OVERVIEW ================= -->
+<div class="two-col">
+  <div style="flex: 1.5;">
+    <h2 class="section-title">Strategy Overview</h2>
+    <p>{{ strategy.description }}</p>
+  </div>
+  <div style="flex: 1;">
+    <div class="panel">
+      <div class="panel-title">Strategy Information</div>
+      <table class="info-table">
+        {% for row in strategy.info_table|batch(2) %}
+        <tr>
+          {% for label, value in row %}
+          <td class="label">{{ label }}</td>
+          <td class="value">{{ ph(value, "INSERT") }}</td>
+          {% endfor %}
+        </tr>
+        {% endfor %}
+      </table>
+    </div>
+  </div>
+</div>
+
+<!-- ================= PERFORMANCE ================= -->
+<h2 class="section-title">Performance</h2>
+<div class="two-col">
+  <div>
+    <div class="chart-box" style="height: 100%;">
+      {% if growth_chart_uri %}
+        <img src="{{ growth_chart_uri }}" alt="Growth of $1,000">
+      {% else %}
+        <div class="placeholder-block">
+          [INSERT GROWTH OF $1,000 CHART — requires the {{ strategy.name }} strategy's
+          monthly net return series for {{ factsheet_month.split(' ')[-1] }} YTD.]
+        </div>
+      {% endif %}
+      <div class="chart-caption">Growth of $1,000 ({{ factsheet_month.split(' ')[-1] }} YTD) &mdash; {{ strategy.name }} vs. {{ performance.growth_chart.benchmark_label }}</div>
+    </div>
+  </div>
+  <div>
+    <div class="chart-box" style="height: 100%;">
+      {% if risk_return_chart_uri %}
+        <img src="{{ risk_return_chart_uri }}" alt="Annualized Risk / Return">
+      {% else %}
+        <div class="placeholder-block">
+          [INSERT RISK / RETURN CHART — requires the {{ strategy.name }} strategy's
+          annualized volatility and return.]
+        </div>
+      {% endif %}
+      <div class="chart-caption">Annualized Risk / Return Profile</div>
+    </div>
+  </div>
+</div>
+
+<div style="margin-top: 10px;">
+  <table class="returns-table">
+    <thead>
+      <tr>
+        <th>Monthly Net Returns (%)</th>
+        {% for m in performance.monthly_returns.months %}<th>{{ m }}</th>{% endfor %}
+        <th>YTD</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>{{ strategy.name }}</td>
+        {% for v in performance.monthly_returns.strategy %}
+          <td>{{ monthcell(v) }}</td>
+        {% endfor %}
+        <td class="ytd">{{ monthcell(performance.monthly_returns.strategy_ytd) }}</td>
+      </tr>
+      <tr>
+        <td><em>{{ performance.growth_chart.benchmark_label }}</em></td>
+        {% for v in performance.monthly_returns.benchmark %}
+          <td>{{ monthcell(v) }}</td>
+        {% endfor %}
+        <td class="ytd">{{ monthcell(performance.monthly_returns.benchmark_ytd) }}</td>
+      </tr>
+    </tbody>
+  </table>
+  <div class="chart-caption">* Returns are estimated, net of all fees and expenses, and unaudited. {{ performance.growth_chart.benchmark_label }} data sourced from Bloomberg.</div>
+</div>
+
+<!-- ================= PERFORMANCE CHARACTERISTICS ================= -->
+<h2 class="section-title">Performance Characteristics</h2>
+<div class="two-col">
+  <div><table class="char-table">
+    <tr><td class="label">Annualized Volatility</td><td class="value">{{ ph(performance.characteristics.annualized_vol, "INSERT") }}</td></tr>
+    <tr><td class="label">Annualized Return</td><td class="value">{{ ph(performance.characteristics.annualized_return, "INSERT") }}</td></tr>
+    <tr><td class="label">Sharpe Ratio</td><td class="value">{{ ph(performance.characteristics.sharpe, "INSERT") }}</td></tr>
+  </table></div>
+  <div><table class="char-table">
+    <tr><td class="label">Best Month</td><td class="value">{{ ph(performance.characteristics.best_month, "INSERT") }}</td></tr>
+    <tr><td class="label">Worst Month</td><td class="value">{{ ph(performance.characteristics.worst_month, "INSERT") }}</td></tr>
+    <tr><td class="label">Positive Months</td><td class="value">{{ ph(performance.characteristics.positive_months, "INSERT") }}</td></tr>
+  </table></div>
+  <div><table class="char-table">
+    <tr><td class="label">Max Drawdown</td><td class="value">{{ ph(performance.characteristics.max_drawdown, "INSERT") }}</td></tr>
+    <tr><td class="label">Beta vs. SPX</td><td class="value">{{ ph(performance.characteristics.beta_vs_spx, "INSERT") }}</td></tr>
+    <tr><td class="label">Strategy Inception</td><td class="value">{{ ph(performance.characteristics.inception, "INSERT") }}</td></tr>
+  </table></div>
+</div>
+
+<!-- ================= RISK GUARDRAILS ================= -->
+<h2 class="section-title">Risk Guardrails</h2>
+<div class="two-col">
+  <div><table class="guardrail-table">
+    <thead><tr><th>Parameter</th><th>Limit</th></tr></thead>
+    <tbody>
+      {% for label, value in guardrails[:half_guardrails] %}
+      <tr><td>{{ label }}</td><td>{{ value }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+  <div><table class="guardrail-table">
+    <thead><tr><th>Parameter</th><th>Limit</th></tr></thead>
+    <tbody>
+      {% for label, value in guardrails[half_guardrails:] %}
+      <tr><td>{{ label }}</td><td>{{ value }}</td></tr>
+      {% endfor %}
+    </tbody>
+  </table></div>
+</div>
+
+<!-- ================= COMMENTARY ================= -->
+<h2 class="section-title">{{ factsheet_month }} Strategy Commentary</h2>
+<p>{{ ph(commentary, "INSERT MONTHLY COMMENTARY FOR " + strategy.name.upper()) }}</p>
+
+<!-- ================= PORTFOLIO MANAGER PROFILE ================= -->
+<h2 class="section-title">Portfolio Manager Profile</h2>
+<div class="pm-card">
+  <div class="pm-photo">PHOTO</div>
+  <div>
+    <div class="pm-name">{{ ph(pm_profile.name, "INSERT PM NAME") }}{% if pm_profile.credentials %}, {{ pm_profile.credentials }}{% endif %}</div>
+    <div class="pm-title">{{ ph(pm_profile.title, "INSERT TITLE") }}</div>
+    <div>{{ ph(pm_profile.bio, "INSERT 2-4 SENTENCE PM BIOGRAPHY — years of experience, prior firms, track record, area of focus.") }}</div>
+  </div>
+</div>
+
+<!-- ================= FOOTER / DISCLOSURES ================= -->
+<div class="footer">
+  <div class="disclosure-block"><b>Informational Purposes Only.</b> {{ disclosures.informational }}</div>
+  <div class="disclosure-block"><b>Confidentiality.</b> {{ disclosures.confidentiality }}</div>
+  <div class="disclosure-block"><b>Registration.</b> {{ disclosures.registration }}</div>
+  <div class="footer-bar">
+    {{ firm.name }} LLC &nbsp;|&nbsp; {{ firm.address }} &nbsp;|&nbsp; {{ firm.email }} &nbsp;|&nbsp; {{ firm.website }}
+  </div>
+</div>
+
+</body>
+</html>

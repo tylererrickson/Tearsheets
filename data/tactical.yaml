@@ -1,0 +1,51 @@
+strategy:
+  name: "Tactical"
+  info_table:
+    - ["Lead Portfolio Manager", null]
+    - ["Allocation of Fund NAV", "16%"]
+    - ["Managers on Platform", "4"]
+    - ["Strategy Type", "Tactical / Event-Driven Equity"]
+    - ["Primary Benchmark", "SPX Index"]
+    - ["Strategy Inception", "Jan 2026"]
+  description: >
+    The Tactical strategy pursues opportunistic, event-driven, and shorter-duration equity trades
+    across four portfolio managers on the platform, rotating exposure as market catalysts emerge.
+    It represents 16% of Fund NAV. [INSERT — describe the tactical managers' typical holding periods,
+    catalysts traded, and position sizing approach.]
+
+performance:
+  growth_chart:
+    months: ["Jan", "Feb", "Mar", "Apr", "May"]
+    strategy_values: [null, null, null, null, null]
+    benchmark_values: [1013, 1004, 953, 1052, 1107]
+    benchmark_label: "SPX Index"
+  monthly_returns:
+    months: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"]
+    strategy: ["TBD", "TBD", "TBD", "TBD", "TBD", null, null, null, null, null, null, null]
+    strategy_ytd: "TBD"
+    benchmark: [1.3, -0.9, -5.1, 10.4, 5.2, null, null, null, null, null, null, null]
+    benchmark_ytd: 10.6
+  risk_return:
+    strategy_vol: null
+    strategy_return: null
+    benchmark_vol: 4.2
+    benchmark_return: 14.5
+    benchmark_label: "Fund (ROF)"
+  characteristics:
+    annualized_vol: null
+    annualized_return: null
+    sharpe: null
+    best_month: null
+    worst_month: null
+    max_drawdown: null
+    beta_vs_spx: null
+    positive_months: null
+    inception: "Jan 2026"
+
+commentary: null
+
+pm_profile:
+  name: null
+  credentials: null
+  title: "Lead Portfolio Manager, Tactical Strategy"
+  bio: null

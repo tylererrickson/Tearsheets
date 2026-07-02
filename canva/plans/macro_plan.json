@@ -1,0 +1,187 @@
+{
+  "strategy": "macro",
+  "page_id": "PBgjyXZftDWS8qd0",
+  "text_ops": [
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB25yNtbnK53rvMw",
+      "text": "Factsheet: May 2026"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB62mvBBc1z1SyBb",
+      "text": "Strategy Overview\nThe Macro strategy allocates capital directionally across global rates, currency, and commodity markets, expressing top-down macroeconomic views. It represents the Fund's largest single strategy allocation at 35% of NAV, managed by one portfolio manager on the Riptide platform. [INSERT \u2014 describe the manager's macro thesis, instruments traded, and risk framework.]\nGrowth of $1,000 (2026 YTD)\nMacro Strategy vs. SPX Index"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB8vWJRCzjmv6FWq",
+      "text": "Jan 2026 Delaware Series\nLLC\n$50M\nUSD"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBcnsKP4mlld3bcR",
+      "text": "Pass-Thru 20%"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBxQfNDXk2tMMkXP",
+      "text": "$1.0M Monthly"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBlPK4L1nwrVCC3b",
+      "text": "Quarterly Goldman Sachs,\nPershing\nAscent Group\nCartesian FinOps"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBzF5Qc4LGFgxYBZ",
+      "text": "Value\n[INSERT]"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LByVDXP855xQFSFf",
+      "text": "[INSERT]\n[INSERT]\nN/A"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LByx2r7X8gMVJtTT",
+      "text": "[INSERT]\n[INSERT]\n[INSERT]"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBgNjWJhk3hG1JbR",
+      "text": "2026 Macro\nSPX Index"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBFjm3nS1mxpFz8z",
+      "text": "[INSERT PM NAME] \u2014 Portfolio Manager, Macro Strategy\n\n[INSERT \u2014 years of experience, prior firms, and area of focus.]"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBQlrfBNxCTDDYkR",
+      "text": "May 2026 Strategy Commentary\n[INSERT \u2014 one paragraph on this month's drivers within the Macro strategy, key positioning changes, and outlook.]\n\nInformational Purposes Only. This document does not constitute an offer to sell or a solicitation of an offer to buy any securities. Past performance is not indicative of future results. All returns are estimated, unaudited, and subject to change. Investments in the Fund involve significant risks including loss of the entire investment. The Fund is only available to qualified purchasers as defined under the Investment Company Act of 1940.\n\nConfidentiality. The information contained herein is confidential and proprietary to Riptide Advisors LLC and may not be reproduced or distributed without prior written consent. Any projections, forecasts, or estimates are forward-looking statements based on current assumptions.\n\nRegistration. Riptide Advisors LLC is an Exempt Reporting Adviser (ERA) under the Investment Advisers Act of 1940. As an ERA, the firm files Form ADV with the SEC. ERA status does not imply a certain level of skill or training. Additional information is available in its Form ADV upon request."
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBGRdc3qLgRC89xl",
+      "text": "Jan\nINSERT +1.3"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBwybybJjXXLNn8b",
+      "text": "Feb\nINSERT -0.9"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBbrrVB5W5YYVsjS",
+      "text": "Mar\nINSERT -5.1"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBDW2Cp5W3dxgBtT",
+      "text": "Apr\nINSERT +10.4"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB3j0hyW1C8TNsYK",
+      "text": "May\nINSERT +5.2"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB981vVnn8kn45pq",
+      "text": "Jun\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBrX1Q8BkSLSgFsK",
+      "text": "Jul\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB5lL13XTpzslrPM",
+      "text": "Aug\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBGHwwxsMNW9QMnb",
+      "text": "Sep\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBvlsqcVB3x2NNWf",
+      "text": "Oct\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBwllbM1hrlWzlpb",
+      "text": "Nov\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LBHRcHW5GXM3dwVd",
+      "text": "Dec\n\u2014 \u2014"
+    },
+    {
+      "type": "replace_text",
+      "element_id": "PBgjyXZftDWS8qd0-LB20npplBlQLbPbs",
+      "text": "YTD\nINSERT +10.6"
+    }
+  ],
+  "unmatched_fields": [],
+  "legacy_chart_element_ids_to_delete": [
+    "PBgjyXZftDWS8qd0-LBmMdGT76Hj58nDn",
+    "PBgjyXZftDWS8qd0-LBLTCWG3TJsXNHpd",
+    "PBgjyXZftDWS8qd0-LB1qB6tYTysfcCjm",
+    "PBgjyXZftDWS8qd0-LB00lS9TK5z9NWVc",
+    "PBgjyXZftDWS8qd0-LBQXn9tKgD7XGCMG",
+    "PBgjyXZftDWS8qd0-LBYCnJ5Kk3FRPmZc",
+    "PBgjyXZftDWS8qd0-LBBTlYR4MfK7yM1C",
+    "PBgjyXZftDWS8qd0-LBh2Qx7t7z4V9QvH",
+    "PBgjyXZftDWS8qd0-LBkL6n47vT5thVxP",
+    "PBgjyXZftDWS8qd0-LBqt4m7WLx9PJBrb",
+    "PBgjyXZftDWS8qd0-LBZnsc5XHshbrdgf",
+    "PBgjyXZftDWS8qd0-LBLD51PhXNPtkfct",
+    "PBgjyXZftDWS8qd0-LBC80Yyp78Vf6R0m",
+    "PBgjyXZftDWS8qd0-LBcfqlDx0whw3NPN",
+    "PBgjyXZftDWS8qd0-LBLD1gKdS1M5nCZL",
+    "PBgjyXZftDWS8qd0-LBSbYT6b8ghP2hBK",
+    "PBgjyXZftDWS8qd0-LB7zcVhcn3Tm1tY4",
+    "PBgjyXZftDWS8qd0-LBJbCcNbfCVR5jRk",
+    "PBgjyXZftDWS8qd0-LBLwByPFcqK2zG3f",
+    "PBgjyXZftDWS8qd0-LB1fDYNJ9qpFKjFn",
+    "PBgjyXZftDWS8qd0-LB07w5GBDBZh0Mny",
+    "PBgjyXZftDWS8qd0-LB7kmcwwRwHz6YSs",
+    "PBgjyXZftDWS8qd0-LBDsNzDY6mGkwQhh",
+    "PBgjyXZftDWS8qd0-LBJSrpG8kyWNPdfF",
+    "PBgjyXZftDWS8qd0-LBWm9NqDySYbZj4K",
+    "PBgjyXZftDWS8qd0-LBdGgZ419Dcz2pS7",
+    "PBgjyXZftDWS8qd0-LB48c9k06fcfKp9s",
+    "PBgjyXZftDWS8qd0-LB9kXnYSs8TmG9hr",
+    "PBgjyXZftDWS8qd0-LBrKCF1cxD8NKbjZ"
+  ],
+  "charts": {
+    "growth": {
+      "local_png": "/home/user/Tearsheets/canva/charts/macro_growth.png",
+      "box": {
+        "top": 405,
+        "left": 31,
+        "width": 361,
+        "height": 168
+      },
+      "existing_element_id": null,
+      "action": "insert_fill"
+    },
+    "risk_return": {
+      "local_png": "/home/user/Tearsheets/canva/charts/macro_riskreturn.png",
+      "box": {
+        "top": 405,
+        "left": 417,
+        "width": 364,
+        "height": 168
+      },
+      "existing_element_id": null,
+      "action": "insert_fill"
+    }
+  }
+}

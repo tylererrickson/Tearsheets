@@ -14,6 +14,24 @@ factsheet_month: "May 2026"
 cusip: "76799E955"
 confidentiality_line: "FOR QUALIFIED PURCHASERS ONLY"
 
+# Fund Information panel. inception/aum/fees/minimum/prime_broker are the
+# fields the Canva update script can override per strategy or per month;
+# the rest (structure, currency, fund admin, etc.) are fixed platform
+# terms and generally shouldn't need to change.
+fund_terms:
+  inception: "Jan 2026"
+  structure_domicile: ["Delaware Series", "LLC"]
+  platform_aum: "$50M"
+  currency: "USD"
+  mgmt_fee: "Pass-Thru"
+  incentive_fee: "20%"
+  min_invest: "$1.0M"
+  subscription: "Monthly"
+  redemption: "Quarterly"
+  prime_broker: "Goldman Sachs, Pershing"
+  fund_admin: "Ascent Group"
+  mid_back_office: "Cartesian FinOps"
+
 # Platform-wide risk guardrails (same across strategies per the master
 # fund factsheet). Override per-strategy if a strategy carries a
 # tighter limit.
